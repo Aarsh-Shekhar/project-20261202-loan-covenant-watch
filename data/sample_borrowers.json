@@ -1,0 +1,146 @@
+[
+  {
+    "id": "borrower-001",
+    "exposure": 47058,
+    "signal": 0.2,
+    "urgency": 4
+  },
+  {
+    "id": "borrower-002",
+    "exposure": 87064,
+    "signal": 0.644,
+    "urgency": 7
+  },
+  {
+    "id": "borrower-003",
+    "exposure": 13530,
+    "signal": 0.478,
+    "urgency": 6
+  },
+  {
+    "id": "borrower-004",
+    "exposure": 81222,
+    "signal": 0.842,
+    "urgency": 8
+  },
+  {
+    "id": "borrower-005",
+    "exposure": 5814,
+    "signal": 0.784,
+    "urgency": 3
+  },
+  {
+    "id": "borrower-006",
+    "exposure": 28513,
+    "signal": 0.905,
+    "urgency": 7
+  },
+  {
+    "id": "borrower-007",
+    "exposure": 11642,
+    "signal": 0.812,
+    "urgency": 6
+  },
+  {
+    "id": "borrower-008",
+    "exposure": 45671,
+    "signal": 0.484,
+    "urgency": 5
+  },
+  {
+    "id": "borrower-009",
+    "exposure": 28215,
+    "signal": 0.452,
+    "urgency": 8
+  },
+  {
+    "id": "borrower-010",
+    "exposure": 23279,
+    "signal": 0.322,
+    "urgency": 8
+  },
+  {
+    "id": "borrower-011",
+    "exposure": 50009,
+    "signal": 0.462,
+    "urgency": 6
+  },
+  {
+    "id": "borrower-012",
+    "exposure": 52029,
+    "signal": 0.801,
+    "urgency": 6
+  },
+  {
+    "id": "borrower-013",
+    "exposure": 74733,
+    "signal": 0.936,
+    "urgency": 6
+  },
+  {
+    "id": "borrower-014",
+    "exposure": 5136,
+    "signal": 0.494,
+    "urgency": 9
+  },
+  {
+    "id": "borrower-015",
+    "exposure": 40472,
+    "signal": 0.808,
+    "urgency": 6
+  },
+  {
+    "id": "borrower-016",
+    "exposure": 69107,
+    "signal": 0.686,
+    "urgency": 5
+  },
+  {
+    "id": "borrower-017",
+    "exposure": 47092,
+    "signal": 0.814,
+    "urgency": 8
+  },
+  {
+    "id": "borrower-018",
+    "exposure": 35235,
+    "signal": 0.588,
+    "urgency": 1
+  },
+  {
+    "id": "borrower-019",
+    "exposure": 84877,
+    "signal": 0.143,
+    "urgency": 2
+  },
+  {
+    "id": "borrower-020",
+    "exposure": 64995,
+    "signal": 0.417,
+    "urgency": 1
+  },
+  {
+    "id": "borrower-021",
+    "exposure": 17804,
+    "signal": 0.237,
+    "urgency": 5
+  },
+  {
+    "id": "borrower-022",
+    "exposure": 12057,
+    "signal": 0.477,
+    "urgency": 9
+  },
+  {
+    "id": "borrower-023",
+    "exposure": 52539,
+    "signal": 0.542,
+    "urgency": 3
+  },
+  {
+    "id": "borrower-024",
+    "exposure": 23020,
+    "signal": 0.154,
+    "urgency": 7
+  }
+]
